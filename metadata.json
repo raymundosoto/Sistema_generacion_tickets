@@ -1,0 +1,7 @@
+{
+  "name": "TriPass Event Manager",
+  "description": "Advanced event attendance system with triple-ticket validation, Excel import, and AI-powered reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
