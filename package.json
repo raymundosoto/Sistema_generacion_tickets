@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@google/genai": "^0.1.1",
+    "@google/genai": "latest",
     "@yudiel/react-qr-scanner": "^2.0.0",
     "jspdf": "^2.5.1",
     "jspdf-autotable": "^3.8.2",
